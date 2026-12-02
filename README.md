@@ -26,7 +26,7 @@ A simple local Python and MySQL project for recording vehicle maintenance. It us
    Copy-Item .env.example .env
    ```
 
-   Set `DB_PASSWORD` to your MySQL password (leave it empty if your local account has none). Keep `.env` private; it is excluded from Git.
+   Set `DB_PASSWORD` to your MySQL password (leave it empty if your local account has none). Keep `.env` private. It is excluded from Git.
 5. Start the app:
 
    ```powershell
@@ -39,8 +39,8 @@ A simple local Python and MySQL project for recording vehicle maintenance. It us
 
 - Add a user and register a vehicle. Update the vehicle's current mileage as it changes.
 - Add service types and service locations, then record completed work under Maintenance history. Select a vehicle to see its history and total cost.
-- Add an upcoming service with a due date, due mileage, or both. A pending schedule shows **Due now** when either its date has arrived or the vehicle's current mileage has reached its due mileage. Otherwise it shows **Upcoming**. Mark it completed when finished; add a maintenance record separately to keep the service details and cost.
-- Entries added in a form are available in the selections after Streamlit refreshes; select another menu item or reload the page if needed.
+- Add an upcoming service with a due date, due mileage, or both. A pending schedule shows **Due now** when either its date has arrived or the vehicle's current mileage has reached its due mileage. Otherwise it shows **Upcoming**. Mark it completed when finished. Add a maintenance record separately to keep the service details and cost.
+- Entries added in a form are available in the selections after Streamlit refreshes. Select another menu item or reload the page if needed.
 
 The six tables use primary and foreign keys. The application uses parameterized SQL, joins, an aggregate total, and commits or rolls back changes.
 
